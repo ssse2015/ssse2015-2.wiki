@@ -6,6 +6,8 @@ Oy-Story
 ## Description
 A point-and-click adventure story about the history and the impact of oysters on our life.
 
+## Pic of the Team
+
 ## Tweetpitch
 An interactive educational plot-driven adventure to teach kids and young adults about the importance of oysters to the environment.
 
