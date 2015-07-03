@@ -3,8 +3,6 @@ Welcome to the ssse2015-2 wiki!
 ## App name
 Oy-Story
 
-## Pic of the team
-
 ## Description
 A point-and-click adventure story about the history and the impact of oysters on our life.
 
