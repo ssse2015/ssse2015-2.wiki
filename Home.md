@@ -6,17 +6,20 @@ Oy-Story
 ## Pic of the team
 
 ## Description
+A point-and-click adventure story about the history and the impact of oysters on our life.
 
 ## Tweetpitch
-An interactive educational plot-driven adventure to teach kids and young adults about the importance of oysters to the environment
+An interactive educational plot-driven adventure to teach kids and young adults about the importance of oysters to the environment.
 
 ## Icon
-
+![Oy-Story](18230.jpg)
 
 ## Try out our mobile web site
 [http://oy-story.azurewebsites.net](http://oy-story.azurewebsites.net)
 
-## Pic of our persona
+## Target Audience
+
+Kids and young adults interested in casual games, who likes animals/environment, and likely is very attached to their smart phone and social media. A short attention span and a need for instant gratification necessitates a game which will catch their attention, keep it and make them tell their friends.
 
 ## Pics of our design
 
