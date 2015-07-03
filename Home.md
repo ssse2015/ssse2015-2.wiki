@@ -14,7 +14,7 @@ An interactive educational plot-driven adventure to teach kids and young adults 
 
 
 ## Try out our mobile web site
-[http://www.oy-story.azurewebsites.net](http://www.oy-story.azurewebsites.net)
+[http://oy-story.azurewebsites.net](http://oy-story.azurewebsites.net)
 
 ## Pic of our persona
 
