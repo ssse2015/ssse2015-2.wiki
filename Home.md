@@ -1,8 +1,6 @@
 Welcome to the ssse2015-2 wiki!
 
 ## App name
-### Oy-Story
-
 
 ## Pic of the team
 
