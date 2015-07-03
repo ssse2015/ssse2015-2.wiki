@@ -22,6 +22,6 @@ An interactive educational plot-driven adventure to teach kids and young adults 
 Kids and young adults interested in casual games, who likes animals/environment, and likely is very attached to their smart phone and social media. A short attention span and a need for instant gratification necessitates a game which will catch their attention, keep it and make them tell their friends.
 
 ## Pics of our design
-![Title Screen]()
+![Title Screen](https://github.com/ssse2015/ssse2015-2/blob/master/GenBG.png?raw=true)
 ![Dump Truck](https://github.com/ssse2015/ssse2015-2/blob/master/dump_truck.jpg?raw=true)
 ## Presentation 
